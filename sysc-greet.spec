@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:		sysc-greet
-Version:	1.3.1
+Version:	1.4.0
 Release:	1
 Source0:	https://github.com/Nomadcxx/sysc-greet/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 ### Source1 vendor instructions ###
@@ -9,7 +9,8 @@ Source0:	https://github.com/Nomadcxx/sysc-greet/archive/refs/tags/v%{version}.ta
 # go mod vendor
 # tar -cJvf sysc-greet-VERSION-vendor.tar.xz vendor
 # place the vendor archive alongside the source archive
-Source1:	%{name}-%{version}-vendor.tar.xz
+### sysc-greet-1.4.0 made no change to the go.sum or go.mod files, reuse sysc-greet-1.3.1-vendor
+Source1:	%{name}-1.3.1-vendor.tar.xz
 Summary:	A graphical console greeter for greetd
 URL:		https://github.com/Nomadcxx/sysc-greet
 License:	GPL-3.0-only
